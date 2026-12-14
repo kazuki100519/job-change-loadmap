@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027年10月転職ロードマップ</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2433;--sub:#5d6678;--line:#e3e6ee;--acc:#3b6ef5;--acc2:#e8eefe;--ok:#1f9d63;--warn:#c77b0a;--warnbg:#fff4e0}
+@media(prefers-color-scheme:dark){:root{--bg:#10131a;--card:#1a1f2b;--ink:#e8ecf4;--sub:#9aa4b8;--line:#2b3242;--acc:#7da2ff;--acc2:#222c47;--ok:#46c98a;--warn:#f0b04a;--warnbg:#33281a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;padding-bottom:env(safe-area-inset-bottom)}
+header{padding:calc(18px + env(safe-area-inset-top)) 16px 12px;background:var(--card);border-bottom:1px solid var(--line)}
+h1{font-size:19px;margin:0 0 4px}
+header p{margin:0;color:var(--sub);font-size:13px}
+.prog{margin-top:12px}
+.bar{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.prog small{color:var(--sub);font-size:12px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+main{max-width:760px;margin:0 auto;padding:14px 12px 60px}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.card h2{font-size:16px;margin:0 0 8px}
+.card h3{font-size:14px;margin:12px 0 4px;color:var(--acc)}
+.card ul{margin:4px 0;padding-left:20px}
+.card li{margin:2px 0}
+.tag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;background:var(--acc2);color:var(--acc);margin-right:4px;vertical-align:middle}
+.note{background:var(--warnbg);border-left:4px solid var(--warn);padding:10px 12px;border-radius:8px;margin:10px 0;font-size:14px}
+.tl{border-left:3px solid var(--line);margin-left:6px;padding-left:14px}
+.co{display:grid;gap:8px}
+@media(min-width:620px){.co{grid-template-columns:1fr 1fr}}
+.chk{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
+.chk:first-of-type{border-top:0}
+.chk input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--ok)}
+.chk span{flex:1}
+.chk input:checked+span{color:var(--sub);text-decoration:line-through}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.ph b{font-size:12px;color:var(--sub);font-weight:600}
+.when{font-size:12px;color:var(--sub);margin:0 0 6px}
+details{border-top:1px solid var(--line);padding:8px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:6px 0 0;color:var(--ink)}
+.sync{font-size:12px;color:var(--sub);text-align:center;margin-top:8px}
+.reset{display:block;margin:16px auto 0;background:none;border:1px solid var(--line);color:var(--sub);padding:8px 14px;border-radius:8px;font:inherit;font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--acc2)}
+</style>
+</head>
+<body>
+<header>
+  <h1>2027年10月 転職ロードマップ</h1>
+  <p>開発エンジニアとして自社開発企業へ ／ 最終更新 2026-12-14</p>
+  <div class="prog"><div class="bar"><i id="pbar"></i></div><small id="ptxt">進捗 0 / 0</small></div>
+</header>
+<nav id="nav"></nav>
+<main>
+
+<!-- ============ 概要 ============ -->
+<section id="s-overview" class="on">
+  <div class="card">
+    <h2>ひとことで言うと</h2>
+    <p>「開発（下流）から入り、実装を理解したうえで上流も担えるエンジニアになる」ために、<b>2027年10月入社</b>を目標に、自社開発企業の<b>開発エンジニア枠</b>へ転職する。現職を2年超まで続けて継続性の実績をつくりつつ、2026年12月からポートフォリオと開発感覚を仕込む。</p>
+  </div>
+
+  <div class="card">
+    <h2>職歴の棚卸し</h2>
+    <div class="tl">
+      <h3>1社目：約3年（新卒）</h3>
+      <p>kintone受託開発。<span class="tag">強み</span>業務システム開発の基礎／顧客要件の理解。<br><span class="tag">辞めた理由</span>領域が狭く、他の知見を付けたかった（前向き）。</p>
+      <h3>2社目：約1年</h3>
+      <p>社内SE（RPA想定→急遽インフラ担当）。<span class="tag">辞めた理由</span>入社時の想定と実態のズレ／インフラ業務が合わなかった。</p>
+      <h3>3社目：現在1年半（2027年10月で2年超）</h3>
+      <p>スマホアプリ・Webのディレクター。設計・顧客折衝が中心で開発は無し。<span class="tag">強み</span>設計経験、Claude Codeの業務活用。<br><span class="tag">辞めたい理由</span>①開発業務が無い（入社時説明とのズレ）／契約・見積調整が苦手 ②社風が合わない。</p>
+    </div>
+    <div class="note"><b>共通パターン：</b>2社目・3社目で「聞いていた業務と実態のズレ」が発生。次は<b>入社前の確認</b>でここを潰すのが最重要。</div>
+  </div>
+
+  <div class="card">
+    <h2>見えてくる志向（自己分析）</h2>
+    <ul>
+      <li><b>手を動かして形にするのが好き</b>：1社目（開発）には前向きな理由で、3社目は開発が無いことが不満。</li>
+      <li><b>契約・金額の調整は苦手</b>：事業側の折衝より、技術的な意思決定に近い立場が向く。</li>
+      <li><b>上流への関心はある</b>：「下流を理解したうえで上流」という順序にこだわりがある＝設計の質を上げたい。</li>
+      <li><b>環境（人・雰囲気）を重視</b>：愚痴が多い文化が合わない。→ 面談で「チームの会話の質」を観察する。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>希望条件</h2>
+    <div class="co">
+      <div><span class="tag">最優先</span>やりたい業務内容（実装から）</div>
+      <div><span class="tag">事業形態</span>自社サービス／自社開発（客先常駐なし）</div>
+      <div><span class="tag">働き方</span>テレワーク可（フルリモート or ハイブリッド）</div>
+      <div><span class="tag">勤務地</span>千葉県、または千葉から通える東京</div>
+    </div>
+    <h3>優先順位をつけておく（面談で迷わないため）</h3>
+    <ul>
+      <li><b>Must：</b>実装業務が主務／客先常駐なし／通勤可能</li>
+      <li><b>Want：</b>テレワーク週2〜3日以上／AI開発ツールを活用／上流へ広がる事例あり</li>
+      <li><b>Nice：</b>技術ブログ・OSS文化／少人数で裁量が大きい</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>狙い目の企業タイプ</h2>
+    <ul>
+      <li><b>少〜中規模の自社サービス／自社開発（Web・アプリ）</b>：職種が分断されにくく、実装〜設計まで一気通貫で関われる。スマホアプリ・Webの設計経験が活きる。</li>
+      <li><b>応募職種：</b>「ディレクター／PM」枠ではなく、<b>ソフトウェア／Web／アプリエンジニア</b>枠。</li>
+      <li><b>相性が良さそうな領域：</b>kintone・業務システム経験を活かせるSaaS／業務改善系プロダクト、モバイルアプリ（設計経験を活かせる）。</li>
+      <li><b>慎重に見る：</b>SES・客先常駐が混在する会社、「エンジニア募集」でも実態が要件定義中心の求人。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ロードマップ ============ -->
+<section id="s-road">
+  <div class="card">
+    <h2>全体の流れ</h2>
+    <table>
+      <tr><th>時期</th><th>フェーズ</th><th>ゴール</th></tr>
+      <tr><td>2026/12〜2027/2</td><td>1 基礎リハビリ＆1本目完成</td><td>1本目を公開（GitHub＋README）</td></tr>
+      <tr><td>2027/3〜5</td><td>2 実績の肉付け＆情報収集</td><td>2本目 or 機能拡張／企業リスト</td></tr>
+      <tr><td>2027/6〜7</td><td>3 書類準備＆カジュアル面談</td><td>職務経歴書完成／面談を数社</td></tr>
+      <tr><td>2027/8〜9</td><td>4 応募・選考〜内定・退職</td><td>内定承諾、退職交渉、引き継ぎ</td></tr>
+      <tr><td>2027/10</td><td>入社</td><td>新しい職場へ</td></tr>
+    </table>
+    <div class="note"><b>逆算の注意：</b>10月入社には<b>9月中旬までに退職届提出</b>が目安（就業規則の退職申出期限を要確認、通常1〜2か月前）。そのため内定は遅くとも<b>8月末</b>を目標にし、応募は<b>7月下旬から</b>始める。</div>
+  </div>
+
+  <div class="card">
+    <h2>開発感覚を取り戻す4ステップ</h2>
+    <details><summary>✅ ステップ1：作るものを「1画面・1機能」で決める（完了）</summary><p>自分が触ってすぐ動きがわかる最小構成を定義。</p></details>
+    <details><summary>✅ ステップ2：AIと対話して骨組みを作る（完了）</summary><p>まず動くMVPを形にした。</p></details>
+    <details open><summary>▶ ステップ3：コードを「読解・修正」する（現在地）</summary>
+      <p>① 入口と流れを掴む：画面操作→処理→結果までの流れをAIに図解してもらう<br>
+      ② 気になる箇所を深掘り：処理の意図・データ構造を解説してもらいつつ読む<br>
+      ③ 小さな変更を自分で入れる：文言・条件分岐など、壊れても戻せる所から（Gitで戻せる状態で）<br>
+      ④ エラー・挙動のズレを直す：原因の仮説→AIとすり合わせ→仕組みを理解して修正</p>
+      <p><b>ポイント：</b>AIに直させる前に<b>自分の予想を一度書く</b>。面接で「なぜこう書いたか」を説明できる状態が目標。</p></details>
+    <details><summary>ステップ4：仕上げとアウトプット</summary><p>小さな機能改善を1つ追加（実装〜動作確認）→ GitHub公開＋README（目的・主な機能・設計で意識したこと・工夫点）。</p></details>
+  </div>
+
+  <div id="phases"></div>
+</section>
+
+<!-- ============ チェックリスト ============ -->
+<section id="s-check">
+  <div class="note">チェックはこの画面で完結します。進捗は上部のバーに反映されます。</div>
+  <div id="lists"></div>
+  <div class="sync" id="sync"></div>
+  <button class="reset" id="reset">すべてのチェックをリセット</button>
+</section>
+
+<!-- ============ 面接・面談 ============ -->
+<section id="s-interview">
+  <div class="card">
+    <h2>想定質問と答えの骨子</h2>
+    <details><summary>Q. なぜ転職回数が多いのですか？</summary><p>回数の説明ではなく<b>軸の一貫性</b>で答える。「1社目でkintone開発→広い技術に触れたい、2社目は想定と違う業務、3社目で設計・上流を経験し<b>実装を理解した上で上流を担いたい</b>という軸が明確になった。次は腰を据えて長く貢献したい」。他責の言い回し（「聞いていたのと違った」）は避け、<b>入社前確認を徹底する</b>という学びとして語る。</p></details>
+    <details><summary>Q. なぜディレクターから開発職へ？</summary><p>「設計の質は実装の理解で決まると実感。設計者として手戻りや実装負荷を肌で知りたい」。ポートフォリオ（1本目）の実物で裏付ける。</p></details>
+    <details><summary>Q. 開発のブランクをどう埋めた？</summary><p>作成ツールのURL・GitHubを提示。READMEの設計意図、AIとの分担（何を任せ、何を自分で判断したか）、直したバグの原因を説明できるようにしておく。</p></details>
+    <details><summary>Q. AIをどう使っている？</summary><p>Claude Codeを設計や実装に活用。<b>コードを読み・レビューし・妥当性を判断する</b>ところまで自分で行うと答える。AI任せではなく、品質を担保する工夫（テスト、レビュー観点）を具体例で。</p></details>
+    <details><summary>Q. 見積もりや折衝が苦手とのことだが上流に行きたいのでは？</summary><p>「契約調整より、<b>技術的な意思決定・設計</b>に近い上流を担いたい」と区別して伝える。</p></details>
+    <details><summary>Q. 5年後のキャリアは？</summary><p>実装からスタートし、設計・技術選定・チーム牽引（テックリード的な役割）へ広げたい。</p></details>
+    <details><summary>Q. 退職理由は？</summary><p>前向きに：「開発に軸足を置いて実装から上流まで一貫して関わりたい。現職では設計・折衝が中心で、それが叶わないため」。社風への不満は口にしない。</p></details>
+  </div>
+
+  <div class="card">
+    <h2>入社前に確認する質問リスト</h2>
+    <p style="color:var(--sub);font-size:13px">ミスマッチ防止のため、カジュアル面談・オファー面談で聞く。</p>
+    <ul>
+      <li>入社後3〜6か月の業務割合は？（実装・テスト：設計・折衝）</li>
+      <li>配属（アサイン）はどう決まる？ 入社後に変わりうる？</li>
+      <li>開発→上流へ広がった社員の事例は？</li>
+      <li>客先常駐・他社への出向の可能性は？（契約書面に明記されるか）</li>
+      <li>チームの人数・雰囲気、相談・質問のしやすさ、1日の会話の様子</li>
+      <li>コードレビュー／テスト／リリースの進め方</li>
+      <li>AIツール（Claude Code等）の方針・導入状況・コスト負担</li>
+      <li>リモートの実態（出社頻度、新人でも可か）と通勤時間の目安</li>
+      <li>評価制度、試用期間の条件、残業の実態</li>
+      <li>直近の離職率・中途の定着状況</li>
+    </ul>
+    <div class="note"><b>オファー面談では：</b>聞いた内容を<b>労働条件通知書（職種・業務内容・勤務地）に反映</b>してもらう。口頭だけで終わらせない。</div>
+  </div>
+
+  <div class="card">
+    <h2>職務経歴書のポイント</h2>
+    <ul>
+      <li>3社目は「ディレクター」だけでなく<b>設計成果物、技術スタック理解、AI活用による効率化</b>を具体的な数字（工数削減、担当規模）で。</li>
+      <li>1社目のkintone開発は<b>実装経験の証拠</b>として厚めに（JavaScriptカスタマイズ、API連携など、実際に使った技術を列挙）。</li>
+      <li>2社目は短くてもよい。「RPA・インフラで得た学び」を1〜2行で。</li>
+      <li>冒頭の自己PRに<b>「下流から上流まで」の軸</b>を一貫して記載。GitHub・ポートフォリオURLを載せる。</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ 懸念と対策 ============ -->
+<section id="s-risk">
+  <div class="card">
+    <h2>29歳・4社目は不利か？</h2>
+    <p>回数そのものより、<b>①選択の一貫性 ②次で長く働く再現性</b>が見られる。現職を2年超まで続けること、「実装を理解して上流へ」という軸の説明、実物のポートフォリオの3点でカバーできる。29歳はポテンシャル採用と経験者採用の両方に乗れる年代で、十分に戦える。</p>
+    <ul>
+      <li><b>対策1：</b>現職で最低2年（2027年夏以降）を満たしてから退職する。</li>
+      <li><b>対策2：</b>応募先は「長く働く前提で選んでいる」ことを、企業研究の深さで示す。</li>
+      <li><b>対策3：</b>2社目の短期は「業務内容の乖離」と事実ベースで淡々と。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>AI駆動開発時代にどう動くか</h2>
+    <p>求められるのは「手で全部書く力」より<b>AIと対話しながら設計・実装を進め、コードの意味や妥当性を理解・レビュー・修正できる力</b>。すでに設計でClaude Codeを使っている点は強み。</p>
+    <ul>
+      <li><b>やること：</b>AIが書いたコードを<b>自分の言葉で説明</b>できる状態を作る（ステップ3の狙い）。</li>
+      <li><b>見せ方：</b>READMEに「AIに任せた部分／自分で判断した部分」を明記。テスト・型・Lintなど品質担保の仕組みも見せる。</li>
+      <li><b>基礎を補強：</b>Git操作、HTTP/API、DBとSQL、認証、テスト、デプロイは面接で聞かれやすい。</li>
+      <li><b>技術選定：</b>スタックを広げすぎず、<b>志望企業の求人に多い技術（例：TypeScript／React、Kotlin／Swift／Flutter 等）</b>のどれか1つを深掘り。</li>
+      <li><b>時期の難しさ：</b>市場は変化中なので、<b>2027年3〜5月に求人の実態（要求スキル、AI利用方針）を調査</b>し、応募前に方向修正する余地を残す。</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>想定リスクと打ち手</h2>
+    <table>
+      <tr><th>リスク</th><th>打ち手</th></tr>
+      <tr><td>開発エンジニア枠は実務経験が弱く書類で落ちる</td><td>ポートフォリオ＋1社目の開発実績を前面に。経験者枠と未経験歓迎寄りの枠の両方に応募。</td></tr>
+      <tr><td>年収が下がる可能性</td><td>最低ラインを事前に決める。AI活用・設計経験をオファー交渉材料に。</td></tr>
+      <tr><td>また入社後にミスマッチ</td><td>確認質問リストを必ず実施。可能なら現場エンジニアとの面談、技術ブログ確認。</td></tr>
+      <tr><td>現職が忙しく学習時間が取れない</td><td>平日30分＋週末2時間を固定枠に。1週間で1つ小さな成果を目標。</td></tr>
+      <tr><td>内定が遅れ10月に間に合わない</td><td>入社日は11月以降に調整可能な余地を持つ。無理に10月に固執しない。</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h2>転職活動の進め方（補足）</h2>
+    <ul>
+      <li><b>経路：</b>転職エージェント（IT専門）1〜2社＋直接応募＋ダイレクトリクルーティング。「自社開発・開発職・リモート可・千葉/東京」の条件を明確に伝える。</li>
+      <li><b>応募数の目安：</b>書類通過率を考え10〜15社に応募、面接は同時並行で進める。</li>
+      <li><b>情報源：</b>求人サイト、企業のテックブログ、口コミサイト、Wantedly、技術カンファレンス登壇資料。</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<script>
+/* ---------- データ ---------- */
+var PHASES = [
+ {id:"p1",title:"フェーズ1：基礎リハビリ＆1本目完成",when:"2026年12月〜2027年2月",goal:"開発の感覚を取り戻し、作成中ツールを形にして公開する",
+  items:[
+   "作成中ツールの入口〜処理の流れを把握（AIに図解を依頼）",
+   "データ構造・主要な処理を読み、自分の言葉でメモにまとめる",
+   "表示文言・条件分岐など小さな変更を自分で入れてコミット",
+   "意図的にエラーを起こし、原因の仮説→修正まで行う",
+   "小さな機能改善を1つ追加（実装〜動作確認）",
+   "テスト（最低限の動作確認手順 or 自動テスト）を用意",
+   "GitHubに公開（不要ファイル・秘密情報の混入チェック）",
+   "READMEを書く（目的・主な機能・設計で意識したこと・工夫点・AIとの分担）",
+   "現職の在籍期間・退職申出期限を就業規則で確認"]},
+ {id:"p2",title:"フェーズ2：実績の肉付け＆情報収集",when:"2027年3月〜5月",goal:"「下流から上流まで動ける」裏付けを増やし、候補企業を知る",
+  items:[
+   "2本目のミニアプリ開発、または1本目の機能拡張（API／DB／認証など1テーマ）",
+   "技術メモ・学びの整理（Zenn／Qiita／個人ブログ）を2本以上",
+   "自社開発企業の求人を20社リストアップ（条件に合う順に並べる）",
+   "気になる企業のテックブログ・開発体制を確認",
+   "求人で求められる技術・AI活用方針の傾向をメモ",
+   "転職エージェント2社に登録・条件のすり合わせ（面談）",
+   "志望動機・転職理由の原案を文章化",
+   "貯金・生活費の確認（退職〜入社の空白に備える）"]},
+ {id:"p3",title:"フェーズ3：書類準備＆カジュアル面談",when:"2027年6月〜7月",goal:"転職の軸を言語化し、本格応募前に現場のリアルを知る",
+  items:[
+   "職務経歴書を作成（3社分、実績を数字で）",
+   "履歴書・ポートフォリオ（GitHub／デモURL）を整備",
+   "エージェント・知人に職務経歴書をレビューしてもらう",
+   "気になる企業のカジュアル面談を3〜5社",
+   "面談で業務比率（開発:折衝）・アサイン・AI活用を確認",
+   "想定質問（転職回数・開発職志望理由）の回答を声に出して練習",
+   "現職が2年に到達（2027年夏）したことを確認"]},
+ {id:"p4",title:"フェーズ4：本格応募・選考〜内定・退職",when:"2027年8月〜9月",goal:"納得感のある企業から内定を得て、円満に引き継ぐ",
+  items:[
+   "本命〜準本命10社前後に応募（並行して進める）",
+   "技術質問・コード解説（自作ツールの説明）の対策",
+   "面接後に確認事項リストで入社前チェック",
+   "オファー面談で入社後の役割・アサイン・勤務地・リモート条件を再確認",
+   "労働条件通知書に職種・業務内容が正しく記載されているか確認",
+   "内定承諾・入社日の確定",
+   "上司へ退職の意思を伝える（承諾後に正式な退職届）",
+   "引き継ぎ資料作成・有給消化の調整",
+   "社会保険・年金・雇用保険の手続きを確認",
+   "2027年10月 入社 🎉"]}
+];
+var CHK = [
+ {id:"c1",title:"面談・面接で確認すること",items:[
+   "入社後3〜6か月の業務割合（実装・テスト vs 設計・折衝）",
+   "開発エンジニアとして入社後、上流へ関わりを広げた社員の事例",
+   "チームの開発体制と雰囲気（コミュニケーション、質問・相談のしやすさ）",
+   "Claude CodeなどAIツールの活用方針と現場での浸透度",
+   "リモートワークの運用（出社頻度、居住地からの通勤可否）",
+   "客先常駐・出向の可能性（契約上の記載も）",
+   "コードレビュー・テスト・リリースの進め方",
+   "評価制度・試用期間・残業の実態"]},
+ {id:"c2",title:"応募前のセルフチェック",items:[
+   "応募職種が開発エンジニア枠である（ディレクター／PM枠ではない）",
+   "客先常駐なし、または明確に限定されている",
+   "通勤可能（千葉 or 千葉から通える東京）またはフルリモート",
+   "ポートフォリオ・READMEに設計意図を書いてある",
+   "転職理由が前向きな表現で、一貫した軸で説明できる"]}
+];
+/* ---------- 状態 ---------- */
+var state = {}, LS_KEY = "career-roadmap-v1", syncMode = "この端末のみ保存", updatedAt = 0, syncKey = "";
+try{ state = JSON.parse(localStorage.getItem(LS_KEY)||"{}") || {}; }catch(e){ state = {}; }
+
+function allIds(){
+  var ids=[]; PHASES.concat(CHK).forEach(function(g,gi){ g.items.forEach(function(_,i){ ids.push(g.id+"_"+i); }); }); return ids;
+}
+function save(){
+  try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){}
+  updatedAt = Date.now(); push();
+}
+function render(){
+  var ph = document.getElementById("phases");
+  var ls = document.getElementById("lists");
+  ph.innerHTML = ""; ls.innerHTML = "";
+  PHASES.forEach(function(g){ ph.appendChild(groupEl(g, true)); });
+  var h = document.createElement("div"); h.className="card";
+  h.innerHTML = "<h2>ロードマップ（フェーズ別）</h2><p style='color:var(--sub);font-size:13px;margin:0'>各フェーズのタスクをチェックして進捗を管理します。</p>";
+  ls.appendChild(h);
+  PHASES.concat(CHK).forEach(function(g){ ls.appendChild(groupEl(g, false)); });
+  update();
+}
+function groupEl(g, withWhen){
+  var d = document.createElement("div"); d.className = "card";
+  var done = g.items.filter(function(_,i){ return state[g.id+"_"+i]; }).length;
+  var head = document.createElement("div"); head.className="ph";
+  var t = document.createElement("h2"); t.textContent = g.title;
+  var c = document.createElement("b"); c.textContent = done+"/"+g.items.length; c.dataset.cnt = g.id;
+  head.appendChild(t); head.appendChild(c); d.appendChild(head);
+  if(g.when){ var w=document.createElement("p"); w.className="when"; w.textContent = g.when+" ｜ ゴール："+g.goal; d.appendChild(w); }
+  g.items.forEach(function(txt,i){
+    var id = g.id+"_"+i;
+    var lab = document.createElement("label"); lab.className="chk";
+    var cb = document.createElement("input"); cb.type="checkbox"; cb.checked=!!state[id]; cb.dataset.id=id;
+    cb.addEventListener("change", function(){
+      if(cb.checked) state[id]=1; else delete state[id];
+      document.querySelectorAll('input[data-id="'+id+'"]').forEach(function(o){ o.checked=cb.checked; });
+      save(); update();
+    });
+    var sp = document.createElement("span"); sp.textContent = txt;
+    lab.appendChild(cb); lab.appendChild(sp); d.appendChild(lab);
+  });
+  return d;
+}
+function update(){
+  var ids = allIds().filter(function(id){ return id.indexOf("p")===0; }); /* 進捗はロードマップのみ */
+  var n = ids.filter(function(id){ return state[id]; }).length;
+  document.getElementById("pbar").style.width = (ids.length? n/ids.length*100:0)+"%";
+  document.getElementById("ptxt").textContent = "ロードマップ進捗 "+n+" / "+ids.length+"（"+Math.round(n/ids.length*100)+"%）";
+  PHASES.concat(CHK).forEach(function(g){
+    var done = g.items.filter(function(_,i){ return state[g.id+"_"+i]; }).length;
+    document.querySelectorAll('[data-cnt="'+g.id+'"]').forEach(function(e){ e.textContent = done+"/"+g.items.length; });
+  });
+  document.getElementById("sync").textContent = "保存状態：" + syncMode;
+}
+/* ---------- タブ ---------- */
+var TABS = [["s-overview","概要"],["s-road","ロードマップ"],["s-check","チェックリスト"],["s-interview","面接・面談"],["s-risk","懸念と対策"]];
+var nav = document.getElementById("nav");
+TABS.forEach(function(t,i){
+  var b=document.createElement("button"); b.textContent=t[1]; b.dataset.t=t[0]; if(i===0) b.className="on";
+  b.addEventListener("click", function(){ show(t[0]); location.hash = t[0].replace("s-","tab-"); });
+  nav.appendChild(b);
+});
+function show(id){
+  document.querySelectorAll("section").forEach(function(s){ s.classList.toggle("on", s.id===id); });
+  nav.querySelectorAll("button").forEach(function(b){ b.classList.toggle("on", b.dataset.t===id); });
+  window.scrollTo(0,0);
+}
+function fromHash(){
+  var h = (location.hash||"").replace("#","").replace("tab-","s-");
+  if(document.getElementById(h)) show(h);
+}
+window.addEventListener("hashchange", fromHash);
+document.getElementById("reset").addEventListener("click", function(){
+  if(this.dataset.arm!=="1"){ this.dataset.arm="1"; this.textContent="もう一度押すと全てリセット"; var me=this; setTimeout(function(){ me.dataset.arm=""; me.textContent="すべてのチェックをリセット"; },4000); return; }
+  state = {}; save(); render(); this.dataset.arm=""; this.textContent="すべてのチェックをリセット";
+});
+render(); fromHash();
+/* ---------- 端末間同期（Firebase Realtime Database / REST） ---------- */
+/* ★ 公開前に、自分のFirebase Realtime DatabaseのURLを入れる（例: "https://xxxx-default-rtdb.asia-southeast1.firebasedatabase.app"）。空なら同期なし */
+var FB_URL = "https://job-change-loadmap-default-rtdb.asia-southeast1.firebasedatabase.app/";
+(function(){
+  if(!FB_URL) return;
+  var m = (location.hash||"").match(/k=([A-Za-z0-9_-]{16,})/), k = m ? m[1] : "";
+  try{ if(k) localStorage.setItem("career-sync-key", k); else k = localStorage.getItem("career-sync-key")||""; }catch(e){}
+  if(k){ syncKey = k; try{ history.replaceState(null,"",location.pathname); }catch(e){} }
+})();
+function endpoint(){ return FB_URL.replace(/\/$/,"")+"/career/"+syncKey+".json"; }
+function push(){
+  if(!FB_URL||!syncKey) return;
+  fetch(endpoint(),{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({checked:state,updated:updatedAt})})
+    .then(function(r){ if(!r.ok) throw 0; syncMode="同期中（最終保存 "+new Date().toLocaleTimeString("ja-JP")+"）"; update(); })
+    .catch(function(){ syncMode="同期エラー（この端末には保存済み）"; update(); });
+}
+function pull(){
+  if(!FB_URL||!syncKey) return;
+  fetch(endpoint()).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+    if(d && d.updated && d.updated>updatedAt){
+      state = d.checked || {}; updatedAt = d.updated;
+      try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){}
+      render();
+    }else if(!d){ push(); }
+    syncMode="同期中（最終確認 "+new Date().toLocaleTimeString("ja-JP")+"）"; update();
+  }).catch(function(){ syncMode="同期エラー（この端末には保存済み）"; update(); });
+}
+function setupSyncUi(){
+  var box = document.getElementById("sync");
+  if(!FB_URL){ syncMode="この端末のみ保存（同期は未設定）"; update(); return; }
+  if(!syncKey){
+    var a=new Uint8Array(18); crypto.getRandomValues(a);
+    syncKey = Array.prototype.map.call(a,function(x){ return ("0"+x.toString(16)).slice(-2); }).join("");
+    try{ localStorage.setItem("career-sync-key", syncKey); }catch(e){}
+  }
+  var link = location.origin+location.pathname+"#k="+syncKey;
+  var p=document.createElement("div"); p.className="card"; p.style.marginTop="12px";
+  p.innerHTML="<h2>別の端末で同期する</h2><p style='font-size:13px;color:var(--sub);margin:0 0 8px'>下のURLをスマホで開くと、同じチェック状態を共有できます（このURLは他人に教えないでください）。</p>";
+  var inp=document.createElement("input"); inp.readOnly=true; inp.value=link; inp.style.cssText="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-size:12px";
+  inp.addEventListener("focus",function(){ inp.select(); });
+  p.appendChild(inp); box.parentNode.insertBefore(p, box);
+  pull(); setInterval(pull,20000);
+  document.addEventListener("visibilitychange",function(){ if(!document.hidden) pull(); });
+}
+setupSyncUi();
+</script>
+</body>
+</html>
